@@ -1,6 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Satria Piningit - Personal Portfolio
 
-## Getting Started
+A modern, responsive personal portfolio website built with the latest web technologies to showcase skills, experience, and projects.
+
+## 🚀 Tech Stack
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+
+## ✨ Features
+
+- **Modern UI/UX:** Clean and minimalist design with a focus on usability.
+- **Responsive Design:** Fully optimized for all device sizes, from mobile to desktop.
+- **Smooth Animations:** Engaging user experience with fluid transitions.
+- **Section Navigation:** Easy navigation through Hero, About, Skills, Experience, Projects, and Contact sections.
+
+## 🛠️ Getting Started
 
 First, run the development server:
 
@@ -16,18 +33,11 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `app/`: Next.js App Router pages and layouts.
+- `components/`: Reusable React components (Hero, About, Skills, etc.).
+- `public/`: Static assets.
 
 ## Deploy on Vercel
 
